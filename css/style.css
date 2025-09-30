@@ -1,0 +1,966 @@
+/*---------------- All Links --------------------*/
+
+@import url('https://fonts.googleapis.com/css2?family=Style+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Style+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Style+Script&display=swap');
+
+
+/* --------------- Universal Section Start --------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* --------------- Nav Section Start -------------------- */
+
+.navbar {
+    padding: 20px;
+}
+
+.navbar-nav .nav-item a:hover {
+    color: #ffc165;
+}
+
+/* .navbar-brand {
+    padding-left: 150px;
+} */
+
+/* .navbar {
+    padding: 0px 110px 0px 196px;
+} */
+
+/* --------------- Hero Section Start -------------------- */
+
+#hero {
+    background-image: url(../image/bg.png);
+    background-size: cover;
+    background-color: rgb(102, 102, 102);
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: white;
+}
+
+.main-img {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.main-img img {
+    border-radius: 100%;
+    border: 6px solid white;
+    padding: 10px;
+}
+
+.detail {
+    text-align: justify;
+}
+
+.name {
+    padding-bottom: 25px;
+    color: blanchedalmond;
+}
+
+.name::after {
+    content: '';
+    display: block;
+    position: relative;
+    top: 5px;
+    bottom: 2px;
+    left: 0;
+    right: 0;
+    width: 280px;
+    height: 2px;
+    border: 1px solid rgb(255, 153, 0);
+}
+
+/* --------------- Happy Section Start ------------------------ */
+
+#happyclients {
+    padding: 80px 0px 120px 0px;
+    background-image: linear-gradient(#fbead1, #00030c);
+    background-size: cover;
+}
+
+.card {
+    margin-top: 30px;
+    background-color: rgb(0, 0, 0, 0.5);
+    color: white;
+    border-radius: 20px;
+    border: 2px solid white;
+    padding: 10px;
+}
+
+.card p {
+    padding-top: 20px;
+    font-size: 25px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: oblique;
+}
+
+.card span {
+    text-align: center;
+    font-size: 70px;
+    line-height: 1;
+    color: blanchedalmond;
+    padding-bottom: 20px;
+}
+
+/* ------------------------- Services ------------------------ */
+
+#services {
+    background-image: linear-gradient(#00030c, #fbead1);
+    background-size: cover;
+}
+
+#services h1 {
+    text-align: center;
+    padding-top: 90px;
+    padding-bottom: 50px;
+    font-size: 50px;
+    color: white;
+}
+
+
+#services h1 span {
+    color: #ffc165;
+    padding-left: 10px;
+}
+
+.services-card {
+    background-color: rgb(0, 0, 0, 0.8);
+    margin-bottom: 50px;
+    margin-top: 0px;
+    color: white;
+    padding: 29px;
+    text-align: center;
+    letter-spacing: 0.5px;
+    border-radius: 0px 30px 0px 30px;
+    position: relative;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.services-card img{
+   padding-right:20px;
+   color: white;
+}
+
+.services-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.5);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: 1;
+}
+
+.services-card:hover {
+    color: black;
+    transform: translateX(-10px);
+}
+
+.services-card:hover::before {
+    opacity: 1;
+}
+
+.services-card a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Testimonails Section Start  */
+
+#testimonails {
+    /* margin-top: 20px; */
+    background-image: linear-gradient(#fbead1, #00030c);
+    padding-top: 10px;
+    padding-bottom: 120px;
+}
+
+#testimonails h1 {
+    padding-top: 40px;
+    padding-bottom: 54px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 50px;
+}
+
+#testimonails h1 span {
+    color: #ffc165;
+}
+
+.test-card {
+    background-color: rgb(250, 235, 215, 0.5);
+    width: 90%;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.out {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.img1 {
+    margin-top: 20px;
+    background-color: rgb(0, 0, 0);
+    height: 80px;
+    width: 80px;
+    margin-bottom: 10px;
+    border-radius: 100%;
+    background-image: url('../image/photo-1464863979621-258859e62245.jpeg');
+    background-size: cover;
+}
+
+.img2 {
+    margin-top: 20px;
+    background-color: rgb(0, 0, 0);
+    height: 80px;
+    width: 80px;
+    margin-bottom: 10px;
+    border-radius: 100%;
+    background-image: url('../image/photo-1494790108377-be9c29b29330.jpeg');
+    background-size: cover;
+}
+
+.img3 {
+    margin-top: 20px;
+    background-color: rgb(0, 0, 0);
+    height: 80px;
+    width: 80px;
+    margin-bottom: 10px;
+    border-radius: 100%;
+    background-image: url('../image/photo-1544005313-94ddf0286df2.jpeg');
+    background-size: cover;
+}
+
+.img4 {
+    margin-top: 20px;
+    background-color: rgb(0, 0, 0);
+    height: 80px;
+    width: 80px;
+    margin-bottom: 10px;
+    border-radius: 100%;
+    background-image: url('../image/1.jpg');
+    background-size: cover;
+}
+
+.name-client {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.name-client p {
+    margin: 0;
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.in-card {
+    margin: 20px auto;
+    padding: 21px;
+    height: 200px;
+    width: 180px;
+    background-color: rgb(66, 60, 60);
+    border-radius: 10px 0 10px 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.in-card p {
+    color: white;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.watch {
+    display: block;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    color: #000000;
+    text-decoration: none;
+}
+
+.name-client span {
+    color: #6a6764;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+/*------------- Team Members Section Start From Here -----------*/
+
+#ourTeam {
+    /* margin-top: 30px; */
+    background-image: linear-gradient(#00030c, #fbead1);
+    background-size: cover;
+    color: white;
+    padding-bottom: 50px;
+}
+
+.top-head {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.top-head p {
+    letter-spacing: 1px;
+}
+
+.top-head h1 {
+    font-size: 50px;
+}
+
+.team-card {
+    text-align: center;
+    height: auto;
+    width: 325px;
+    border-radius: 20px 20px 0px 0px;
+    background: #200029;
+    background: linear-gradient(90deg, rgb(251 232 204) 0%, #ffffff 50%, rgb(255 235 205) 100%);
+}
+
+.team-card p {
+    margin-bottom: 0;
+}
+
+.out-card {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.name4 {
+    margin-top: 10px;
+    background-color: #423c3c;
+    font-size: 30px;
+    padding: 5px 20px 5px 20px;
+}
+
+/*----------- Footer Section Start ----------*/
+
+#footer {
+    /* margin-top: 20px; */
+    background-color: black;
+}
+
+.footer1 {
+    padding-top: 40px;
+    padding-right: 35px;
+}
+
+.footer1 h4 {
+    color: #ffc165;
+}
+
+.footer1 a {
+    text-decoration: none;
+}
+
+.footer1 p {
+    color: white;
+}
+
+.footer2 {
+    padding-top: 40px;
+}
+
+.footer2 h4 {
+    color: #ffc165;
+}
+
+.footer2 p {
+    color: white;
+}
+
+.footer3 {
+    padding-top: 40px;
+
+}
+
+.footer3 h4 {
+    color: #ffc165;
+}
+
+.footer3 p {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.social-media {
+    padding-top: 50px;
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    margin-top: 10px;
+    border: none;
+    border-bottom: 1px solid white;
+    background-color: transparent;
+    padding: 10px;
+}
+
+.line {
+    margin-top: 30px;
+    color: white;
+    border: 0.5px solid white;
+}
+
+.footer-last {
+    padding-top: 20px;
+    padding-bottom: 10px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+.footer-last span {
+    color: #ffc165;
+}
+
+/*------------ Recent Work -----------*/
+
+#recent {
+    /* margin-top:30px; */
+    background-image: linear-gradient(#fbead1, #00030c);
+    background-size: cover;
+}
+
+.mywork {
+    /* padding-top: 30px; */
+    padding-bottom: 60px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.mywork h1{
+     font-size: 50px;
+}
+
+.owl-dots {
+    padding-top: 10px;
+    padding-bottom: 60px;
+}
+
+.owl-nav {
+   padding-bottom:20px;
+}
+
+.owl-item .item img {
+    border-radius: 20px;
+}
+
+.mywork span {
+    color: #ffc165;
+}
+
+.mywork p {
+    font-size: 20px;
+    color:rgb(255, 255, 255);
+}
+
+.owl-carousel .item p {
+    padding-top: 10px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+
+/*----------- Thank you Card -------------*/
+
+
+/* ---------- Services Section Start From the Here -------------- */
+
+#header1 {
+    background-image: url("../image/78.png");
+    background-size: cover;
+}
+
+.servicestop h1 {
+    padding-top: 150px;
+    padding-bottom: 150px;
+    font-size: 100px;
+    text-align: center;
+    color: #fbead1;
+}
+
+
+/* ---------- About Section Start From the Here -------------- */
+
+#header2 {
+    background-image: url("../image/78.png");
+    background-size: cover;
+}
+
+.abouttop h1 {
+    padding-top: 150px;
+    padding-bottom: 150px;
+    font-size: 100px;
+    text-align: center;
+    color: #fbead1;
+}
+
+/* ---------- Project Section Start From the Here -------------- */
+
+#header3 {
+    background-image: url("../image/78.png");
+    background-size: cover;
+}
+
+.projecttop h1 {
+    padding-top: 150px;
+    padding-bottom: 150px;
+    font-size: 100px;
+    text-align: center;
+    color: #fbead1;
+}
+
+#logo {
+    background-image: linear-gradient(#fbead1, #00030c);
+    background-size: cover;
+}
+
+#logo h1 {
+    color: #000000;
+    text-align: center;
+    font-size: 70px;
+    padding-top: 70px;
+    padding-bottom:70px;
+    font-family: "Merienda", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+
+}
+
+#logo2 {
+    background-image: linear-gradient(#00030c, #fbead1);
+    background-size: cover;
+}
+
+#logo2 h1 {
+    color: #ffc165;
+    text-align: center;
+    font-size: 70px;
+    padding-top: 70px;
+    padding-bottom:70px;
+    font-family: "Merienda", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.servicecard {
+    height: auto;
+    width: 100%;
+    margin-top: 30px;
+    /* background-color: #fbead1; */
+
+}
+
+.servicecard img {
+    border-radius: 20px;
+}
+
+/* ---------- Testimonails Section Start From the Here -------------- */
+
+#header4 {
+    background-image: url("../image/78.png");
+    background-size: cover;
+}
+
+.testimonailstop h1 {
+    padding-top: 150px;
+    padding-bottom: 150px;
+    font-size: 100px;
+    text-align: center;
+    color: #fbead1;
+}
+
+
+/* ---------- Testimonails Section Start From the Here -------------- */
+
+#header5 {
+    background-image: url("../image/78.png");
+    background-size: cover;
+}
+
+.contacttop h1 {
+    padding-top: 150px;
+    padding-bottom: 150px;
+    font-size: 100px;
+    text-align: center;
+    color: #fbead1;
+}
+
+
+/* ---------- Testimonails Section Start From the Here -------------- */
+
+#header6 {
+    background-image: url("../image/78.png");
+    background-size: cover;
+}
+
+.blogstop h1 {
+    padding-top: 150px;
+    padding-bottom: 150px;
+    font-size: 100px;
+    text-align: center;
+    color: #fbead1;
+}
+
+/* -------------------- Reel Card Edits ------------------------ */
+
+.reelcard video {
+    margin-top: 30px;
+    border-radius: 20px;
+}
+
+#WebsiteDesign {
+    background-image: linear-gradient(#fbead1, #00030c);
+    background-size: cover;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.graphic {
+    color: #fff;
+    padding: 10px 40px;
+    background-color: rgb(0, 3, 12, 0.7);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 40px 0px 40px 0px;
+}
+
+.graphic h2 {
+    padding-bottom: 10px;
+    font-size: 40px;
+    color: #ffc165;
+}
+
+.graphic h3 {
+    color: #ffc165;
+}
+
+.graphictext p {
+    text-align: center;
+    font-size: 80px;
+    color: #000000;
+    font-family: "Style Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 2px 2px #636363;
+    /* padding-top: 20px; */
+}
+
+.graphicleft {
+    padding: 0px 50px 0px 0px;
+}
+
+.graphicright {
+    padding: 0px 0px 0px 50px;
+}
+
+.graphicleft img {
+    border-radius: 30px;
+    border: 2px solid white;
+    padding: 5px;
+}
+
+.graphicright img {
+    border-radius: 30px;
+    border: 2px solid white;
+    padding: 5px;
+}
+
+
+/* ----------------- testimonailsclient ------------------- */
+
+
+#testimonailsclient {
+    background-image: url("../image/lame.jpg");
+    text-align: center;
+    color: white;
+    padding: 20px 0px;
+}
+
+.view {
+    display: block;
+    margin: auto;
+    margin-top: 50px;
+    border: none;
+    background-color:#ffc165;
+    padding: 15px;
+    font-weight: 500;
+    color: #fbead1;
+    border-radius: 10px;
+}
+
+.viewhai {
+    text-decoration: none;
+}
+
+#contact {
+    background-image: linear-gradient(#fbead1, #00030c);
+    background-size: cover;
+}
+
+/* Spacing */
+.py-7 {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+/* Theme Colors */
+.text-gold {
+    color: #ffc165;
+}
+
+.bg-black {
+    background: #000 !important;
+}
+
+.bg-dark {
+    background: #111 !important;
+}
+
+.border-gold {
+    border: 1px solid #ffc165;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 3.13rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Text Styling */
+.section-text {
+    /* font-size: 1.1rem; */
+    line-height: 1.8;
+    color: #ccc;
+}
+
+/* Buttons */
+.btn-gold {
+    background: #ffc165;
+    color: #000;
+    border-radius: 50px;
+    padding: 12px 28px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background: #e09d00;
+    color: #fff;
+}
+
+.btn-outline-gold {
+    border: 2px solid #ffc165;
+    color: #ffc165;
+    border-radius: 50px;
+    padding: 12px 28px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-gold:hover {
+    background: #ffc165;
+    color: #000;
+}
+
+/* Tech Tools Icons */
+.tool-icon {
+    max-height: 90px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    filter: grayscale(100%) brightness(0.9);
+}
+
+.tool-icon:hover {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+
+/* Footer */
+
+footer .line {
+    border-top: 1px solid #ffc165;
+    margin-top: 20px;
+}
+
+
+#avinlogo .img-fluid {
+    width: 50%;
+}
+
+#why-choose-us .card p {
+    padding-top: 20px;
+    font-size: 16px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;  
+    font-style:normal;
+}
+
+#jack h2{
+    padding-bottom: 40px;
+    font-size:3.13rem;
+}
+
+.contactimg{
+     text-align: center;
+}
+
+/* website project section start from here */
+
+.websitestart{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 100px;
+    gap:25px;
+}
+
+/* website section start from here */
+
+.wrap {
+  margin: 0 auto;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.gallery-wrap,
+#gallery {
+  overflow: hidden;
+}
+
+#filters {
+  margin: 1%;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+}
+
+#filters li {
+  float: left;
+}
+
+#filters li span {
+  display: block;
+  padding: 5px 20px;
+  text-decoration: none;
+  color: #666;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all ease-in-out 0.25s;
+}
+
+#filters li:hover span {
+  color: #000;
+}
+
+#filters li span.active {
+  background: #1fbae7;
+  color: #fff;
+}
+
+.gallery-item {
+  float: left;
+  width: 33.333%;
+  padding: 10px;
+  position: relative;
+  z-index: 10;
+  display: none;
+}
+
+.inside {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.details,
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  opacity: 0;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: all 0.3s ease-in-out;
+  h2 {
+    color: #fff;
+    font-size: 1.5em;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    margin: 0;
+  }
+  p {
+    color: #fff;
+    font-size: 1em;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 0;
+    text-transform: uppercase;
+  }
+}
+
+.inside img {
+  float: left;
+  width: 100%;
+}
+
+.overlay {
+  background: rgba(59, 59, 59, 0.8);
+  z-index: 1;
+  transition: all 0.7s ease-in-out;
+}
+
+.gallery-item:hover .details,
+.gallery-item:hover .overlay {
+  opacity: 1;
+}
+
+@media (max-width: 30em) {
+  .wrap {
+    padding-left: 1em;
+    padding-right: 1em;
+  }
+
+  .gallery-item {
+    float: none;
+    width: 100%;
+  }
+}
+
+#gallery{
+    padding-bottom:100px;
+}

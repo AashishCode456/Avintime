@@ -1,0 +1,133 @@
+/*------------- Media-query Start From here ----------------*/
+
+
+/*------------------ From 1400px to 1200px ----------------*/
+
+@media screen and (min-width: 1200px) and (max-width: 1400px) {}
+
+/*------------------ From 1200px to 992px ----------------*/
+
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+
+    .abouttop h1 {
+        font-size: 80px;
+    }
+
+    .servicestop h1 {
+        font-size: 80px;
+    }
+
+    .projecttop h1 {
+        font-size: 80px;
+    }
+
+    .testimonailstop h1 {
+        font-size: 80px;
+    }
+
+    .contacttop h1 {
+        font-size: 80px;
+    }
+
+}
+
+/*------------------ From 992px to 768px ----------------*/
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+
+    .abouttop h1 {
+        font-size: 60px;
+    }
+
+
+    .servicestop h1 {
+        font-size: 60px;
+    }
+
+    .projecttop h1 {
+        font-size: 60px;
+    }
+
+    .testimonailstop h1 {
+        font-size: 60px;
+    }
+
+    .contacttop h1 {
+        font-size: 60px;
+    }
+
+
+}
+
+/*------------------ From 768px to 576px ----------------*/
+
+@media screen and (min-width: 576px) and (max-width: 768px) {
+
+    .abouttop h1 {
+        font-size: 40px;
+    }
+
+    .servicestop h1 {
+        font-size: 40px;
+    }
+
+    .projecttop h1 {
+        font-size: 40px;
+    }
+
+    .testimonailstop h1 {
+        font-size: 40px;
+    }
+
+      .contacttop h1 {
+         font-size: 40px;
+    }
+
+    .top-head h1{
+        font-size:40px;
+    }
+
+
+}
+
+/*------------------ From 576px to 320px ----------------*/
+
+@media screen and (min-width: 320px) and (max-width: 576px) {
+
+    .abouttop h1 {
+        font-size: 20px;
+    }
+
+    .servicestop h1 {
+        font-size: 20px;
+    }
+
+    .projecttop h1 {
+        font-size: 20px;
+    }
+
+    .testimonailstop h1 {
+        font-size: 20px;
+    }
+
+      .contacttop h1 {
+         font-size: 20px;
+    }
+
+    #whatsapp{
+        display: none;
+    }
+
+     .top-head h1{
+        font-size:25px;
+    }
+
+}
+
+
+@media screen and (min-width: 320px) and (max-width: 340px) {
+
+    .navbar-brand img{
+        width:90px;
+    }
+}
